@@ -61,7 +61,7 @@
     "del-cli": "8.0.1",
     "npm-run-all2": "9.1.0",
     "oxfmt": "0.82.0",
-    "oxlint": "1.96.0",
+    "oxlint": "1.97.0",
     "oxlint-tsgolint": "7.0.2009"
   },
   "engines": {
