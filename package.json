@@ -65,7 +65,7 @@
     "oxlint-tsgolint": "7.1.2000"
   },
   "engines": {
-    "node": ">=20.19.0"
+    "node": ">=24.0.0"
   },
   "packageManager": "pnpm@12.31.0"
 }
