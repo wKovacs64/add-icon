@@ -1,5 +1,15 @@
 # Change Log
 
+## 2.0.0
+
+### Major Changes
+
+- [#69](https://github.com/wKovacs64/add-icon/pull/69) [`bb45789`](https://github.com/wKovacs64/add-icon/commit/bb4578938d33777398fd342d3370f5f5c1243950) Thanks [@wKovacs64](https://github.com/wKovacs64)! - Require Node.js 24 or later
+
+### Patch Changes
+
+- [#69](https://github.com/wKovacs64/add-icon/pull/69) [`bb45789`](https://github.com/wKovacs64/add-icon/commit/bb4578938d33777398fd342d3370f5f5c1243950) Thanks [@wKovacs64](https://github.com/wKovacs64)! - Require esbuild 0.28.1 or later, which fixes [GHSA-g7r4-m6w7-qqqr](https://github.com/advisories/GHSA-g7r4-m6w7-qqqr)
+
 ## 1.2.2
 
 ### Patch Changes
